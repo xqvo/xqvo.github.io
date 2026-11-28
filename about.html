@@ -2,7 +2,6 @@
 layout: default
 title: About
 ---
-
   <h2>Biography</h2>
 
   <!-- Layout: the photo floats on the left and the text wraps around it, then continues below it.
@@ -10,6 +9,7 @@ title: About
   <style>
     .bio { display: flow-root; margin-top: 10px; }
     .bio-photo { float: left; width: 220px; margin: 0 22px 12px 0; }
+    .bio > p:first-of-type { margin-top: 0; }
     @media (max-width: 600px) {
       .bio-photo { float: none; display: block; width: 100%; max-width: 320px; margin: 0 auto 16px; }
     }
