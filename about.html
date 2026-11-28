@@ -5,13 +5,20 @@ title: About
 
   <h2>Biography</h2>
 
-  <div class="grid">
-    <div>
-      <!-- Upload your headshot to: /assets/img/headshot.jpg -->
-      <img src="/assets/img/headshot.jpg" alt="Quoc Vo headshot" />
-    </div>
+  <!-- Layout: the photo floats on the left and the text wraps around it, then continues below it.
+       On narrow screens (phones) the photo sits on its own line above the text. -->
+  <style>
+    .bio { display: flow-root; margin-top: 10px; }
+    .bio-photo { float: left; width: 220px; margin: 0 22px 12px 0; }
+    @media (max-width: 600px) {
+      .bio-photo { float: none; display: block; width: 100%; max-width: 320px; margin: 0 auto 16px; }
+    }
+  </style>
 
-    <div>
+  <div class="bio">
+      <!-- Upload your headshot to: /assets/img/headshot.jpg -->
+      <img class="bio-photo" src="/assets/img/headshot.jpg" alt="Quoc Vo headshot" />
+
           <p>I am a Research Instructor at the University of Pittsburgh School of Medicine, working at the intersection of soft matter physics,
             mechanics, and human tissue engineering. My path started in mechatronics. At Ho Chi Minh City University of Technology, I built
             autonomous robotic systems for pipe and duct inspection and, as principal investigator, led a city-funded project to develop an
@@ -25,16 +32,16 @@ title: About
           <p>Since 2021, at the University of Pittsburgh, I have carried this physical foundation into organs-on-chips. I developed the
             ECM-Vascular-Chip, a matrix-embedded human microvessel platform with controlled flow and matrix mechanics, featured on the inside
             front cover of <em>Advanced Functional Materials</em>. I have also built tools that measure tissue function without disrupting it,
-            including a method to quantify ciliary beating and mucociliary transport in airway tissue (<em>STAR Protocols</em>).
+            including a method to quantify ciliary beating and mucociliary transport in airway tissue (<em>STAR Protocols</em>).</p>
           <p>Looking ahead, my goal is to build human tissue models that capture the physical forces and mechanics cells experience in the
             body, and to use them to understand how tissues fail in disease. By combining engineered microenvironments with quantitative,
             non-disruptive measurements, I aim to make preclinical testing more predictive and to shorten the path from laboratory discovery
             to patient benefit. I welcome collaborations across academia and industry.
             Learn more about my work <a href="/research.html">here</a>.</p>
-            
+
       <p>
-        <a href="https://scholar.google.com/citations?user=RGKbnusAAAAJ&hl=en/" target="_blank" rel="noopener">Google Scholar</a> ·
-        <a href="https://www.linkedin.com/in/quoc-vo-494029166/" target="_blank" rel="noopener">LinkedIn</a> ·
+        <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a> ·
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> ·
         <a href="https://github.com/xqvo" target="_blank" rel="noopener">GitHub</a>
       </p>
 
@@ -47,7 +54,6 @@ title: About
         <span class="pill">Down syndrome (T21),</span>
         <span class="pill">Multi-omics + machine learning</span>
       </div>
-    </div>
   </div>
 
   <hr />
