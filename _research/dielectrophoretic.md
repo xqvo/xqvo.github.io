@@ -25,4 +25,5 @@ Beyond electronic cooling, this electrically controlled mediation of vapor or ai
 ### Related publications
 1.	Q. Vo, and T. Tran, Mediation of Lubricated Air Films using Spatially Periodic Dielectrophoretic Effect, Nature Communications 12, 4289, 2021.
 2.	TB Nguyen, Q. Vo, X Shang, F Buang, T Tran, Film Boiling Suppression and Boiling Heat Transfer Enhancement by Dielectrophoretic Effect, Thermal Science and Engineering Progress 40, 101796, 2023.
+3.	Q. Vo, Y. Fujita, Y. Tagawa, T. Tran. Anisotropic Behaviours of Droplets Impacting on Dielectrowetting Substrates. Soft Matter 16, 2621–2628, 2020.
 
